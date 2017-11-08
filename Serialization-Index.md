@@ -10,7 +10,7 @@ Component Mesh:
   
 Size of Serialization (as **uint**)  
 Component Type (as **int**)  
-Normals Size  (as **uint**)
+Normals Size  (as **uint**)  
 Normals (as **float3**)  
 Vertex Size (as **uint**)  
 Vertex (as **float3**)  
