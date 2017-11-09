@@ -16,3 +16,25 @@ Vertex Size (as **uint**)
 Vertex (as **float3**)  
 Index Size (as **uint**)  
 Index (as **float3**)  
+
+Component Camera:  
+  
+Size of Serialization (as **uint**)  
+Component Type (as **int**)  
+Frustum Far Plane  (as **float**)  
+Frustum Near Plane (as **float**)  
+Horizontal FOV (as **float**)  
+Vertical FOV (as **float**)  
+Bool Culling (as **bool**)  
+Bool Draw Frustum (as **bool**)  
+Bool Active Camera (as**bool**)  
+
+Component Material:  
+  
+Size of Serialization (as **uint**)  
+Component Type (as **int**)  
+Texture Buffer (as **uint**)  
+Dimensions (as **float2**)  
+Path Length (as **uint**)  
+Path (as **std::string**)  
+Color (as **float3**)  
