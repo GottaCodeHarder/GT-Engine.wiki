@@ -1,4 +1,4 @@
-GTE Files (GT Extension) are serialized in the following way:  
+**GTE Files** (GT Extension) are serialized in the following way:  
 
 * GameObject -----  
 Size of Serialization (as **uint**)    
