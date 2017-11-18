@@ -17,10 +17,10 @@ Size of Serialization (as **uint**)
 Component Type (as **int**)  
 Normals Size  (as **uint**)  
 Normals (as **float3**)  
-Vertex Size (as **uint**)  
-Vertex (as **float3**)  
 Index Size (as **uint**)  
 Index (as **float3**)  
+Vertex Size (as **uint**)  
+Vertex (as **float3**)  
 UVs (as **float2**)  
 
 * Component Material -----  
