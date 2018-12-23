@@ -1,1 +1,1 @@
-![yo](https://imgur.com/wNo37Rm)
+![yo](https://i.imgur.com/wNo37Rm.gif)
